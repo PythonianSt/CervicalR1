@@ -89,4 +89,4 @@ with tab2:
 
 st.divider()
 
-st.caption("KU KPS Pain Consult • Doctor QR • No AI • No data collection")
+st.caption("KU KPS Infirmary")
